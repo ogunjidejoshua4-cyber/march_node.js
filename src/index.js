@@ -11,7 +11,7 @@ app.use(express.json());
 
 app.use(
   cors({
-    origin: "http://localhost:5173", // Adjust this to your frontend URL
+    origin: "https://march-react-js.vercel.app", // Adjust this to your frontend URL
   }),
 );
 const port = envObj.port;
